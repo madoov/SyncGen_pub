@@ -129,7 +129,7 @@ module settings #(
     input  wire        osc_settled,
     output reg         out_en,
     output wire        pending,
-    output wire        pend_m,            // 1 行目の * と APPLY の CHANGED: pending + 波形を読んだ・記録したがまだ APPLY していない (wpl、2026-11-26)
+    output wire        pend_m,            // 1 行目の # と APPLY の CHANGED: pending + 波形を読んだ・記録したがまだ APPLY していない (wpl、2026-11-26)
     // ユーザープリセット (preset_store)
     output reg          st_save,
     output reg          st_load,
@@ -348,14 +348,14 @@ module settings #(
     //    3 PAL 576I テレビ出力用 625 ライン系のインターレース (H 864、V 625 = 50Hz のフィールド。288 + 3 + 3 + 18 = 312。
     //               FP を 3 にして、垂直同期の前の等化パルス 6 個が表示のあるラインにかからないようにする)
     //                                           13.5MHz    720/12/64/68     576/3/3/18    N/N SEP  INTER
-    //    4 MSX      MSX (TMS9918) 256x192       5.369318MHz 256/23/26/37    192/27/3/40   N/N XOR LOW
+    //    4 MSX      MSX (TMS9918) 256x192       5.369318MHz 256/23/26/37    192/27/3/40   N/N XOR TTL
     //    5 FAMICOM  ファミコン (NES) 256x240     5.369318MHz 256/20/25/40    240/5/3/14    N/N XOR LOW
-    //    6 MSX2 192 MSX2 (V9938) 256x192 60Hz   10.738635MHz 512/43/50/79 192/28/3/39   N/N EQ  LOW
+    //    6 MSX2 192 MSX2 (V9938) 256x192 60Hz   10.738635MHz 512/43/50/79 192/28/3/39   N/N EQ  TTL
     //               (MSX2 の 5 個・X1 40・PC98 GDC の根拠は make_menu_rom.py の PRESETS の注記)
-    //    7 MSX2 212 MSX2 (V9938) 256x212 60Hz   10.738635MHz 512/43/50/79 212/18/3/29   N/N EQ  LOW
-    //    8 MSX2 424 MSX2 (V9938) 512x424 インターレース 10.738635MHz 512/43/50/79 424/18/3/29 N/N EQ LOW INTER
-    //    9 MSX2P192 MSX2 (V9938) 256x192 50Hz   10.738635MHz 512/43/50/79 192/52/3/66   N/N EQ  LOW
-    //   10 MSX2P212 MSX2 (V9938) 256x212 50Hz   10.738635MHz 512/43/50/79 212/42/3/56   N/N EQ  LOW
+    //    7 MSX2 212 MSX2 (V9938) 256x212 60Hz   10.738635MHz 512/43/50/79 212/18/3/29   N/N EQ  TTL
+    //    8 MSX2 424 MSX2 (V9938) 512x424 インターレース 10.738635MHz 512/43/50/79 424/18/3/29 N/N EQ TTL INTER
+    //    9 MSX2P192 MSX2 (V9938) 256x192 50Hz   10.738635MHz 512/43/50/79 192/52/3/66   N/N EQ  TTL
+    //   10 MSX2P212 MSX2 (V9938) 256x212 50Hz   10.738635MHz 512/43/50/79 212/42/3/56   N/N EQ  TTL
     //   11 MD H40   メガドライブ 320x224        6.711647MHz 320/28/32/47    224/11/3/24   N/N XOR TTL
     //   12 PC80/88L PC-8001 / PC-8801 の 15kHz 640x200 (2026-10-31 実機の値に。以前は PC-88 LO の名前で 200 ライン系の代表値)
     //               H 合計 896・V 合計 260 = 15.98kHz / 61.46Hz (MAME の pc8001 / pc8801 の画面設定と同じ)。
@@ -466,8 +466,8 @@ module settings #(
     //   (SCAN はプリセットを選ぶと 2 / 3 / 8 / 25 / 32 / 34 で INTER、ほかは PROG になる)
     //   電圧 (SYNC LV): 複合同期 (XOR) のプリセットは、実機の同期のつなぎ方に合わせて入れる (2026-10-31)。
     //     TTL: FM-7 (TTL の同期)、メガドライブ (2 の CSYNC 端子は TTL。初代国内版は映像から取るので LOW 相当)、
-    //          Amiga (23 ピンの CSYNC は TTL)
-    //     LOW: MSX (MSX2 の RGB21 = 映像と同じ 75Ω の低いレベル)、ファミコン・C64 (RGB 出力はなく同期は映像の中)
+    //          Amiga (23 ピンの CSYNC は TTL)、MSX / MSX2 (2026-12-06 に LOW から。RGB21 の CSYNC は 75Ω 負荷で 1.8Vpp という計測結果の情報 (RetroCastX の資料、自らの実測ではない) に合わせる)
+    //     LOW: ファミコン・C64 (RGB 出力はなく同期は映像の中)
     //     PC-88 HI / PC80/88L / X1 / X1TURBO は SEP だが TTL (回路図で確認。VSYNC の位置 VS OFS も入れる。pfix)
     //     そのほかの別々の同期 (SEP) のプリセットは SYNC LV を PRESET を選び始める前の値のままにする
     // 値の表は tools/make_menu_rom.py の PRESETS (2026-11-12 に preset() / pname() / pfix() の LUT の表から移した。容量削減)。

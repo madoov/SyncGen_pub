@@ -20,7 +20,7 @@ module menu_display #(
     input  wire [5:0]  rd_code,          // bit5 = 1: 項目ではない階層メニューの行 ([1:0] = 0 BACK / 1〜3)
     input  wire [26:0] rd_val,
     input  wire [1:0]  rd_kind,
-    input  wire        pending,          // 未確定の変更あり → 1行目に "*"
+    input  wire        pending,          // 未確定の変更あり → 1行目に "#" (2026-12-07 に "*" から。変更できない項目の頭の "*" と区別する)
     input  wire [63:0] rd_text,          // kind 3 (文字列) の内容
     input  wire [3:0]  rd_cursor,        // kind 3 で反転する桁 (8 = なし)
     input  wire        rd_lock,          // 1 = TV OUT のため変更できない (選択肢は ----、数値はラベルを AUTO に)
@@ -225,7 +225,7 @@ module menu_display #(
                 winv    <= sel && edit && blink && (kind != 2'd3) &&
                            (tot ? (tcur[0] ? (col >= 4'd12) : (col >= 4'd7 && col <= 4'd10)) : (col >= 4'd8));
                 if (line == 3'd0 && col == 4'd5)
-                    wd <= pending ? "*" : " ";
+                    wd <= pending ? "#" : " ";
                 else if (fq && col >= 4'd4) begin                   // FREQ の数字 (10 の位の 0 は空白)
                     if (col == 4'd6 || col == 4'd13)                wd <= ".";
                     else if (col == 4'd9)                           wd <= "k";
