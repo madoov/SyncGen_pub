@@ -1,0 +1,205 @@
+(footprint "BOOMELE_XH-3P_SMD_P2.50mm_Vertical_C146126"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "BOOMELE XH-3P SMD vertical, 3 pins, pitch 2.50mm, LCSC C146126, datasheet CF.GG.XH.020 recommended layout")
+	(tags "connector XH SMD vertical 2.50mm C146126")
+	(property "Reference" "REF**"
+		(at 0 -6 0)
+		(layer "F.SilkS")
+		(uuid "92f4c950-52d5-47a2-97a1-4b34c627b5b6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "XH-3P_SMD"
+		(at 0 6 0)
+		(layer "F.Fab")
+		(uuid "aa1049eb-c529-41dd-8138-b8a99c3b3c02")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/1a3615d5824db607a8065bd792e08474.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "32906882-21b3-45e9-bf2c-e8700bd70d09")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C146126"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "41e0d4c7-46de-4e2e-93bd-559dc15b7d39")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd roundrect
+		(at -2.5 2.5)
+		(size 1.3 4.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "86721d16-6b20-490d-9b1c-19789cf62031")
+	)
+	(pad "2" smd roundrect
+		(at 0 2.5)
+		(size 1.3 4.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "369b7993-dce2-46f4-89b5-47f71d8d8142")
+	)
+	(pad "3" smd roundrect
+		(at 2.5 2.5)
+		(size 1.3 4.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "788f851b-10cd-4f62-aaa6-46447aaa3303")
+	)
+	(pad "MP" smd roundrect
+		(at -5.7 -2.8)
+		(size 1.8 3.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "11e38f8e-bdc9-4690-97ba-56679e7a4d64")
+	)
+	(pad "MP" smd roundrect
+		(at 5.7 -2.8)
+		(size 1.8 3.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "6756ae3c-52c0-4408-bc69-599d7917e75c")
+	)
+	(fp_rect
+		(start -6.25 -4.55)
+		(end 6.25 1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c915d672-0fa8-4eb6-9e17-1d9490796998")
+	)
+	(fp_line
+		(start -3.25 1.45)
+		(end -2.5 0.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cc0c8d5b-f4c4-4782-9d6f-f72341f0efe9")
+	)
+	(fp_line
+		(start -2.5 0.7)
+		(end -1.75 1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d98aeb8d-9b2a-4885-85f6-d899328fb1c4")
+	)
+	(fp_line
+		(start -4.54 -4.55)
+		(end 4.54 -4.55)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f93e7157-7992-44e5-9b3e-fe20b978bf2b")
+	)
+	(fp_line
+		(start -6.25 -0.59)
+		(end -6.25 1.45)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7c439e6f-ad9d-494b-9f16-1ee514113b04")
+	)
+	(fp_line
+		(start -6.25 1.45)
+		(end -3.41 1.45)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cbd12698-6647-4699-b3a3-176e9f2aaba0")
+	)
+	(fp_line
+		(start 6.25 -0.59)
+		(end 6.25 1.45)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fcddb5a4-165f-4932-bf04-a0d21d15c64f")
+	)
+	(fp_line
+		(start 6.25 1.45)
+		(end 3.41 1.45)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "04b7ded7-f810-44e5-954d-f74983f7f24c")
+	)
+	(fp_circle
+		(center -4.1 4.2)
+		(end -3.85 4.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "2119bde2-5eb2-45ad-b7e0-55710f9ecce8")
+	)
+	(fp_rect
+		(start -6.85 -5.0)
+		(end 6.85 5.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d1c4f32b-e0fc-45ac-ac9c-3e21cc09a5ac")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -2 0)
+		(layer "F.Fab")
+		(uuid "d96afb25-dcec-49dd-b4be-b6299df730cc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

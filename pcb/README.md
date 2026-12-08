@@ -5,6 +5,8 @@ OUTLAW ビデオ信号ジェネレータの回路図と基板です (KiCad 10)�
 - `Video_signal_checker.kicad_sch` 回路図
 - `Video_signal_checker.kicad_pcb` 基板 (4 層)
 - `Video_signal_checker.kicad_pro` / `.kicad_prl` プロジェクトの設定
+- `Outlaw.pretty/` このプロジェクト用のフットプリント (XH コネクタ・書き込み用のピンヘッダなど)
+- `production/` JLCPCB 用に出力したデータ (ガーバー・BOM・部品の位置)。2026-11-10 (`old`)・11-12 (`new`) に出力したもので、今の基板ファイルより古い。発注するときは今の基板ファイルから出力し直してください。`fabrication-toolkit-options.json` はその出力の設定
 
 ## ライセンス
 

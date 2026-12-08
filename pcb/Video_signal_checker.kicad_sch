@@ -3202,6 +3202,105 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Memory_EEPROM:25LCxxx"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -14736,6 +14835,12 @@
 		(uuid "ae3f5239-c009-4e18-80f3-9b8d0e7f6d94")
 	)
 	(junction
+		(at 84.455 125.095)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aea5ebc5-7181-4a8e-b21f-84b60df42425")
+	)
+	(junction
 		(at 118.11 94.615)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -15214,10 +15319,6 @@
 		(uuid "2b51451b-726e-4b31-b04f-95668aea2ed3")
 	)
 	(no_connect
-		(at 157.48 528.32)
-		(uuid "2cb82524-7153-4e7c-ab01-c09f387b466a")
-	)
-	(no_connect
 		(at 157.48 510.54)
 		(uuid "2d2c7e9e-72cf-4354-98ce-09426e5606fc")
 	)
@@ -15300,6 +15401,10 @@
 	(no_connect
 		(at 353.06 641.35)
 		(uuid "73b7193d-c14d-45a9-9a82-e68a46e251c1")
+	)
+	(no_connect
+		(at 157.48 513.08)
+		(uuid "754aa57b-9596-44e5-9bad-68320e896c71")
 	)
 	(no_connect
 		(at 204.47 518.16)
@@ -15898,6 +16003,16 @@
 			(type default)
 		)
 		(uuid "0ae0339e-2bef-4f9b-829d-0318f9d65de1")
+	)
+	(wire
+		(pts
+			(xy 84.455 125.095) (xy 84.455 132.715)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b709a1f-c6dc-447a-be3b-c1d464080742")
 	)
 	(wire
 		(pts
@@ -17778,6 +17893,16 @@
 			(type default)
 		)
 		(uuid "463a4dae-0576-4e95-8326-053e155424cb")
+	)
+	(wire
+		(pts
+			(xy 53.975 125.095) (xy 56.515 125.095)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "470f3e85-cfd5-40ce-a3a2-e11926cacb44")
 	)
 	(wire
 		(pts
@@ -20901,6 +21026,16 @@
 	)
 	(wire
 		(pts
+			(xy 64.135 125.095) (xy 70.485 125.095)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a698d572-8444-464a-b36a-31da940a282c")
+	)
+	(wire
+		(pts
 			(xy 507.365 242.57) (xy 507.365 250.19)
 		)
 		(stroke
@@ -21468,6 +21603,16 @@
 			(type default)
 		)
 		(uuid "b80e3179-a2ed-4a27-9e1d-96ed85368617")
+	)
+	(wire
+		(pts
+			(xy 78.105 125.095) (xy 84.455 125.095)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b81a08a2-a150-42e4-9869-ad8eba58ada1")
 	)
 	(wire
 		(pts
@@ -25019,16 +25164,6 @@
 		)
 		(uuid "31ccde96-557d-4dbd-ab6e-17708092c07b")
 	)
-	(label "BTN_SEL"
-		(at 162.56 513.08 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3256f886-5215-4940-abfb-3759e9c81c2a")
-	)
 	(label "cap_hs"
 		(at 592.455 487.68 0)
 		(effects
@@ -26319,6 +26454,16 @@
 		)
 		(uuid "934e0be0-c302-44ce-90ac-1ec02709d01c")
 	)
+	(label "VCC"
+		(at 53.975 125.095 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9389376e-51cf-4448-8850-b7d601a1b949")
+	)
 	(label "cvbs3"
 		(at 517.525 440.69 90)
 		(effects
@@ -27519,6 +27664,16 @@
 		)
 		(uuid "e7b6943c-9b05-47a1-acac-f78196431c36")
 	)
+	(label "BTN_SEL"
+		(at 162.56 528.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e7c40957-2f06-4a9c-95b3-89b11cbed90c")
+	)
 	(label "TMS"
 		(at 496.57 245.11 0)
 		(effects
@@ -28074,97 +28229,6 @@
 			(project "Video_signal_checker"
 				(path "/b322126d-1ed5-4de0-bc98-6988194474bb"
 					(reference "RN14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 160.02 513.08 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "01895392-bd39-426c-9851-0ff3541e3a44")
-		(property "Reference" "R10"
-			(at 160.02 508 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 160.02 510.54 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 160.02 513.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 513.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 160.02 513.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C11702"
-			(at 160.02 513.08 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "062c4fc6-24aa-4ed4-8bf1-5300a6ebca52")
-		)
-		(pin "2"
-			(uuid "f2796d0b-181c-439b-a94c-edb58201d439")
-		)
-		(instances
-			(project "Video_signal_checker"
-				(path "/b322126d-1ed5-4de0-bc98-6988194474bb"
-					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -32616,6 +32680,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 366.395 421.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2273e24b-dedb-4732-9f51-e104eb4830de")
+		(property "Reference" "H4"
+			(at 369.57 420.3699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 369.57 422.9099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 366.395 421.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 366.395 421.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 366.395 421.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Video_signal_checker"
+				(path "/b322126d-1ed5-4de0-bc98-6988194474bb"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 52.07 66.675 0)
 		(unit 1)
@@ -32971,6 +33111,82 @@
 			(project "Video_signal_checker"
 				(path "/b322126d-1ed5-4de0-bc98-6988194474bb"
 					(reference "S1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 366.395 405.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "28d4cc40-56d1-435f-bfa6-9411d0e8532c")
+		(property "Reference" "H1"
+			(at 369.57 403.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 369.57 406.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 366.395 405.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 366.395 405.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 366.395 405.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Video_signal_checker"
+				(path "/b322126d-1ed5-4de0-bc98-6988194474bb"
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -33356,6 +33572,97 @@
 			(project "Video_signal_checker"
 				(path "/b322126d-1ed5-4de0-bc98-6988194474bb"
 					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 160.02 528.32 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2e35aca3-1605-4375-adbf-5489bd051ee7")
+		(property "Reference" "R10"
+			(at 160.02 523.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 160.02 525.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+			(at 160.02 528.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 528.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 160.02 528.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 160.02 528.32 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "803671df-d82b-4f17-bab2-d03f148ff962")
+		)
+		(pin "2"
+			(uuid "673b5bcc-1676-432a-8898-7d27e0594279")
+		)
+		(instances
+			(project "Video_signal_checker"
+				(path "/b322126d-1ed5-4de0-bc98-6988194474bb"
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -34853,6 +35160,82 @@
 			(project "Video_signal_checker"
 				(path "/b322126d-1ed5-4de0-bc98-6988194474bb"
 					(reference "R70")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 366.395 416.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "43050054-741d-4b07-985b-04e249a0d55d")
+		(property "Reference" "H3"
+			(at 369.57 415.2899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 369.57 417.8299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 366.395 416.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 366.395 416.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 366.395 416.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Video_signal_checker"
+				(path "/b322126d-1ed5-4de0-bc98-6988194474bb"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -43272,6 +43655,184 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 366.395 411.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "94f822ac-427c-4e38-8903-c595b91e1969")
+		(property "Reference" "H2"
+			(at 369.57 410.2099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 369.57 412.7499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 366.395 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 366.395 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 366.395 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Video_signal_checker"
+				(path "/b322126d-1ed5-4de0-bc98-6988194474bb"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 74.295 125.095 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "95d4890b-2261-42a8-81fd-251b5a04978b")
+		(property "Reference" "D3"
+			(at 75.8825 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5V"
+			(at 75.8825 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+			(at 74.295 125.095 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.295 125.095 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 74.295 125.095 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 74.295 125.095 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2286"
+			(at 74.295 125.095 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dfdfb5e2-4c7e-4cad-8b0a-2b71abf56a1c")
+		)
+		(pin "2"
+			(uuid "048cac21-c0c1-459f-9073-ef6bccf49947")
+		)
+		(instances
+			(project "Video_signal_checker"
+				(path "/b322126d-1ed5-4de0-bc98-6988194474bb"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 577.85 501.65 0)
 		(unit 1)
@@ -50333,6 +50894,83 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 84.455 132.715 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c6386290-4a34-4691-a581-d87dc0371023")
+		(property "Reference" "#PWR022"
+			(at 84.455 139.065 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 84.455 136.525 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 84.455 132.715 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 84.455 132.715 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 84.455 132.715 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e22654e-1ebc-492b-9171-e4eedc7fa7c7")
+		)
+		(instances
+			(project "Video_signal_checker"
+				(path "/b322126d-1ed5-4de0-bc98-6988194474bb"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 98.425 41.275 0)
 		(unit 1)
 		(body_style 1)
@@ -52436,7 +53074,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 242.57 592.455 0)
 			(hide yes)
 			(show_name no)
@@ -53452,6 +54090,85 @@
 			(project "Video_signal_checker"
 				(path "/b322126d-1ed5-4de0-bc98-6988194474bb"
 					(reference "C53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "PWR_FLAG_2")
+		(lib_id "power:PWR_FLAG")
+		(at 84.455 125.095 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e0855ea8-baf4-4248-bb53-dd1e417a2bfa")
+		(property "Reference" "#FLG03"
+			(at 84.455 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 84.455 120.015 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
+			(at 84.455 125.095 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 84.455 125.095 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 84.455 125.095 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f2595e89-4d89-4721-a553-1129e7325892")
+		)
+		(instances
+			(project "Video_signal_checker"
+				(path "/b322126d-1ed5-4de0-bc98-6988194474bb"
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -58401,6 +59118,96 @@
 			(project "Video_signal_checker"
 				(path "/b322126d-1ed5-4de0-bc98-6988194474bb"
 					(reference "IC6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 60.325 125.095 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ffa7e3ff-429f-496b-9a48-24c20f4a53ed")
+		(property "Reference" "R78"
+			(at 60.325 119.38 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.5k"
+			(at 60.325 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+			(at 60.579 124.079 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.325 125.095 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.325 125.095 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25867"
+			(at 60.325 125.095 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dfb51c06-c6ee-4d93-9d60-3a0b26490d6d")
+		)
+		(pin "2"
+			(uuid "e05e0abc-aa86-414f-8e4f-bcf39f64b03b")
+		)
+		(instances
+			(project "Video_signal_checker"
+				(path "/b322126d-1ed5-4de0-bc98-6988194474bb"
+					(reference "R78")
 					(unit 1)
 				)
 			)
